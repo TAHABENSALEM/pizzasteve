@@ -6,6 +6,9 @@ Node.js / Express services, each with its own MongoDB database.
 
 > Team project.
 
+▶️ **[Watch the demo video (1 min)](docs/demo.mp4)**: sign-up, login, catalogue search and filters,
+access control, and the admin adding, editing and deleting a product.
+
 | Product catalogue | Admin — product management |
 |---|---|
 | ![Catalogue](docs/screenshots/catalogue.jpg) | ![Admin products](docs/screenshots/admin-produits.jpg) |
